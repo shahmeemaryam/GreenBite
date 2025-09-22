@@ -1,0 +1,70 @@
+/* ===== Hero Section ===== */
+.hero {
+  position: relative;
+  text-align: center;
+  color: rgb(17, 143, 76);
+}
+
+.hero-bar {
+  position: relative;
+}
+
+.hero-img {
+  width: 100%;
+  height: 60vh;
+  object-fit: cover;
+  filter: brightness(70%);
+}
+
+.hero-text h1 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 2.5rem;
+  background: rgba(12, 204, 38, 0.4);
+  padding: 1rem 2rem;
+  border-radius: 10px;
+}
+
+/* ===== Tips Section ===== */
+.tips {
+  padding: 2rem;
+  text-align: center;
+  background-color:#4CAF50;
+}
+
+.tips h2 {
+  margin-bottom: 1rem;
+}
+/* ===== About Section ===== */
+.about {
+  background: #f9f9f9;   /* light background */
+  padding: 60px 20px;
+  text-align: center;
+  border-top: 3px solid #4CAF50; /* green accent */
+  border-bottom: 3px solid #4CAF50;
+}
+
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #4CAF50; /* matches navbar green */
+  font-weight: 600;
+}
+
+.about p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #333;
+}
+
+.about{
+ margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+background: url("https://tse2.mm.bing.net/th/id/OIF.l9rpwqceL9cfesNSx2bwcg?rs=1&pid=ImgDetMain&o=7&rm=3") no-repeat center center fixed;
+background-size: cover;
+}

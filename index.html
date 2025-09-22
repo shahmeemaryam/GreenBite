@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenBite | Wellness for Life</title>
+  <link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/apple-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192"  href="/android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+<meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" href="css/style.css"  >
+  <link rel="stylesheet" href="css/index.css" >
+  
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  
+  <!-- ✅ Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">GreenBite</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="calculator.html">NutriTracker</a></li>
+        <li><a href="workout.html">Workout</a></li>
+        <li><a href="mindfulness.html">Mindfulness</a></li>
+        <li><a href="contact.html">ContactUs</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">&#9776;</div>
+    </nav>
+  </header>
+
+  <!-- ✅ Hero Section -->
+  <section class="hero">
+    <div class="hero-bar">
+    <img src="images/kidsboat.jpg" alt="Healthy Lifestyle" class="hero-img" />
+    <div class="hero-text"></div>
+      <h1 id="quote">Eat Well, Live Well 🌱</h1>
+    </div>
+  </section>
+
+  <!-- ✅ Featured Content: Daily Health Tip -->
+  <section class="tips">
+    <h2>Health Tip of the Day</h2>
+    <p id="dailyTip"></p>
+  </section>
+  <!-- ✅ About the Page -->
+  <section class="about">
+    <h2>About GreenBite</h2>
+    <p>
+      GreenBite is your all-in-one wellness companion 🌱. Our mission is to help you 
+      eat better, stay active, and live mindfully every day. Explore delicious 
+      healthy recipes, track your nutrition, discover effective workouts, and 
+      practice mindfulness — all in one place.  
+      Whether you're beginning your wellness journey or already living a 
+      healthy lifestyle, GreenBite is here to guide and inspire you. 💚
+    </p>
+  </section>
+
+  <!-- ✅ Footer -->
+  <footer>
+    <div class="newsletter">
+      <h3>Subscribe to our Newsletter</h3>
+      <input type="email" id="emailInput" placeholder="Enter your email" />
+      <button id="subscribeBtn">Subscribe</button>
+      <p id="message"></p>
+    </div>
+    <p>&copy; 2025 GreenBite. All rights reserved.</p>
+  </footer>
+  
+
+  <script src="js/main.js" defer></script>
+  <script src="script.js" defer></script>
+<script>
+    // show a welcome notification
+    showNotification("Welcome to GreenBite!", "success");
+    
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js')
+      .then(reg => console.log('Service Worker registered:', reg))
+      .catch(err => console.log('Service Worker not registered:', err));
+  }
+
+
+</script>
+
+</body>
+</html>

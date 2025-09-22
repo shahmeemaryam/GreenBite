@@ -1,0 +1,138 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+/* ===== Navbar ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #4CAF50;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar .logo {
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #e0f7e0;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+
+
+
+/* ===== Footer ===== */
+footer {
+  background-color:#e0f7e0;
+  color: #4CAF50;
+  padding: 2rem;
+  text-align: center;
+}
+
+footer input {
+  padding: 0.5rem;
+  width: 250px;
+  max-width: 80%;
+  margin-right: 0.5rem;
+  border-radius: 5px;
+  border: none;
+}
+
+footer button {
+  padding: 0.5rem 1rem;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+footer button:hover {
+  background-color: #45a049;
+}
+
+#message {
+  margin-top: 0.5rem;
+  color: #4CAF50;
+  font-weight: 500;
+}
+
+
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background-color: #06850a;
+    position: absolute;
+    width: 100%;
+    top: 60px;
+    left: 0;
+  }
+  .nav-links.show {
+    display: flex;
+  }
+  .hamburger {
+    display: block;
+  }
+}
+
+
+
+
+
+
+
+
+/*notifying all pages*/
+
+.notification {
+    position: absolute;       /* position relative to navbar */
+    top: 3%;                 /* vertical center of navbar */
+    left: 50%;                /* horizontal center */
+    transform: translate(-50%, -50%); /* truly center */
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    z-index: 1000;
+    font-family: 'Poppins', sans-serif;
+    opacity: 0.95;
+    transition: all 0.5s ease;
+}
+
+.notification.info { background-color: #a8cdec; }
+.notification.success { background-color: #4CAF50; }
+.notification.request { background-color: #db98c0; }

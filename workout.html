@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workout Randomizer</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; text-align: center; }
+    label { display: block; margin: 10px 0 5px; }
+    select, button { padding: 10px; margin-bottom: 10px; width: 200px; }
+    #workout-result, #timer { font-size: 1.5em; margin-top: 20px; }
+    #timer { color: #e74c3c; font-weight: bold; }
+  </style>
+  <link rel="apple-touch-icon" sizes="57x57" href="/apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/apple-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192"  href="/android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+<meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" href="css/style.css"  >
+  <link rel="stylesheet" href="css/workout.css" >
+   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+
+  <body class="workout-page"></body>
+    <header>
+    <nav class="navbar">
+      <div class="logo">GreenBite</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="calculator.html">NutriTracker</a></li>
+        <li><a href="workout.html">Workout</a></li>
+        <li><a href="mindfulness.html">Mindfulness</a></li>
+        <li><a href="contact.html">ContactUs</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">&#9776;</div>
+    </nav>
+  </header>
+  <h1>Workout Randomizer</h1>
+
+  <form id="workout-form">
+    <label for="body-part">Select Body Part:</label>
+    <select id="body-part" required>
+      <option value="">Choose...</option>
+      <option value="arms">Arms</option>
+      <option value="legs">Legs</option>
+      <option value="fullbody">Full Body</option>
+    </select>
+
+    <button type="submit">Generate Workout</button>
+  </form>
+
+  <div id="workout-result"></div>
+  <div id="timer"></div>
+<img id="workout-gif" src="hjfjdk.jpg" alt="Workout Animation" style="display:none; width:300px; height:300px; object-fit:cover; margin:20px auto; border-radius:10px;">
+<script src="js/workout.js" defer></Script>
+  <script src="script.js" defer></script>
+<script>
+    
+        showNotification("Train with us", "info");
+    
+</script>
+
+  
+
+</html>
